@@ -108,6 +108,27 @@
 	.ost-modal[data-theme="deeplink"] .ost-list li.cur { background: rgba(255, 80, 200, 0.18); }
 	.ost-modal[data-theme="deeplink"] .ost-list .t { color: #e8fdff; }
 	.ost-pill[data-theme="deeplink"] { background: #031018; color: #dffcff; border-color: #40f0ff; box-shadow: 0 0 18px rgba(64, 240, 255, 0.4); }
+	.ost-modal[data-theme="megapop"] { background: rgba(5, 4, 12, 0.84); }
+	.ost-modal[data-theme="megapop"] .ost-box { background: radial-gradient(ellipse at 30% 0%, #241c3e 0%, #14102a 55%, #0d0b1a 100%); color: #efe6cf;
+		border: 3px solid #c9a24a; border-radius: 2px; box-shadow: 0 0 0 3px #000, 0 0 44px rgba(201, 162, 74, 0.3); }
+	.ost-modal[data-theme="megapop"] .ost-box::after { border-radius: 2px; }
+	.ost-modal[data-theme="megapop"] .ost-side { border-right-color: rgba(201, 162, 74, 0.3); }
+	.ost-modal[data-theme="megapop"] .ost-cover { border-radius: 0; border: 2px solid #6d5628; }
+	.ost-modal[data-theme="megapop"] .ost-head h3 { color: #e8c86a; text-shadow: 2px 2px 0 #3b2d12; }
+	.ost-modal[data-theme="megapop"] .ost-now span, .ost-modal[data-theme="megapop"] .ost-head p, .ost-modal[data-theme="megapop"] .ost-list .t small, .ost-modal[data-theme="megapop"] .ost-vol { color: #a99e86; }
+	.ost-modal[data-theme="megapop"] .ost-seek, .ost-modal[data-theme="megapop"] .ost-list .d { color: #7fd35a; }
+	.ost-modal[data-theme="megapop"] .ost-list .n { color: #c9a24a; }
+	.ost-modal[data-theme="megapop"] .ost-list .t { color: #efe6cf; }
+	.ost-modal[data-theme="megapop"] .ost-ctl button, .ost-modal[data-theme="megapop"] .ost-x { border-radius: 2px; border: 2px solid #6d5628; background: #2b2244; color: #efe6cf; box-shadow: 0 0 0 2px #000; }
+	.ost-modal[data-theme="megapop"] .ost-ctl button:hover, .ost-modal[data-theme="megapop"] .ost-x:hover { background: #3d3060; border-color: #c9a24a; }
+	.ost-modal[data-theme="megapop"] .ost-ctl .ost-play { background: #5a4520; border-color: #c9a24a; }
+	.ost-modal[data-theme="megapop"] input[type=range] { accent-color: #c9a24a; }
+	.ost-modal[data-theme="megapop"] .ost-dl { background: #5a4520; border: 2px solid #c9a24a; border-radius: 2px; color: #efe6cf !important; box-shadow: 0 0 0 2px #000; }
+	.ost-modal[data-theme="megapop"] .ost-dl:hover { background: #745a2a; }
+	.ost-modal[data-theme="megapop"] .ost-list li { border-radius: 2px; }
+	.ost-modal[data-theme="megapop"] .ost-list li:hover { background: rgba(201, 162, 74, 0.08); }
+	.ost-modal[data-theme="megapop"] .ost-list li.cur { background: rgba(201, 162, 74, 0.2); }
+	.ost-pill[data-theme="megapop"] { background: #14102a; color: #efe6cf; border: 2px solid #c9a24a; border-radius: 2px; box-shadow: 0 0 0 2px #000, 0 0 18px rgba(201, 162, 74, 0.35); }
 	@media (max-width: 699px) {
 		.ost-box { grid-template-columns: 1fr; grid-template-rows: auto; height: auto; max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); overflow-y: auto; overscroll-behavior: contain; }
 		.ost-side { overflow: visible; }
@@ -144,6 +165,32 @@
 
 <script>
 window.OST = Object.assign(window.OST || {}, {
+	megapop: {
+		title: "PROJECT MEGAPOP · Original Soundtrack",
+		sub: "15 tracks · three pieces for each of the five eras, from the first campfire to the post-human age",
+		base: "{{ site.cdn_url }}/games/megapop/soundtrack/",
+		cover: "cover.jpg",
+		zip: "{{ site.cdn_url }}/games/megapop_soundtrack.zip",
+		size: "65 MB",
+		artist: "D. B. Waldtier",
+		tracks: [
+			["Where the Mist Rests", "Primitive era", "01-where-the-mist-rests.mp3", 180],
+			["Breath of the Mountain", "Primitive era", "02-breath-of-the-mountain.mp3", 177],
+			["Last Light at the Pass", "Primitive era", "03-last-light-at-the-pass.mp3", 174],
+			["Dew on the Stone Path", "Medieval era", "04-dew-on-the-stone-path.mp3", 178],
+			["Sunlight on the Cobblestones", "Medieval era", "05-sunlight-on-the-cobblestones.mp3", 179],
+			["Sunlight on the Stones", "Medieval era", "06-sunlight-on-the-stones.mp3", 178],
+			["Foundry of Giants", "Industrial era", "07-foundry-of-giants.mp3", 174],
+			["Anvil and Brass", "Industrial era", "08-anvil-and-brass.mp3", 180],
+			["Measured Steel", "Industrial era", "09-measured-steel.mp3", 179],
+			["The Lead Curtain", "Atomic era", "10-the-lead-curtain.mp3", 178],
+			["Room Without Windows", "Atomic era", "11-room-without-windows.mp3", 176],
+			["The Unblinking Lens", "Atomic era", "12-the-unblinking-lens.mp3", 159],
+			["Under a Weightless Sun", "Post-Human era", "13-under-a-weightless-sun.mp3", 174],
+			["Bioluminescent Tide", "Post-Human era", "14-bioluminescent-tide.mp3", 157],
+			["Stillness Between Stars", "Post-Human era", "15-stillness-between-stars.mp3", 170]
+		]
+	},
 	deeplink: {
 		title: "DEEPLINK · Original Soundtrack",
 		sub: "33 tracks · mid-90s trance and hard techno, one track for every dive",

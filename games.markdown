@@ -500,12 +500,13 @@ Think Populus meets Mega-lo-Mania!
   <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/_21-Gv8oUUs?si=J-7osjqc_UMXRCJF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-Here is the full RC1 version. For multiplayer you have to download the zip and launch tools/serve.py (but check DEPLOY.md for details).
+It runs in the browser on WebGPU: Chrome or Edge on a desktop recommended. The Windows and Linux downloads on itch.io add multiplayer for up to four gods, save files and fullscreen. Playable in English, Italian, German, French, Spanish, Portuguese and Chinese.
 <div class="game-actions">
-	<a class="game-button itch-button" href="https://waldtier.itch.io/megapop" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play on itch.io</a>
-	<a class="game-button" href="{{ site.cdn_url }}/games/megapop/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play the latest release candidate!</a>
+	<a class="game-button itch-button" href="https://waldtier.itch.io/megapop" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play or download on itch.io</a>
+	<a class="game-button" href="{{ site.cdn_url }}/games/megapop/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play in browser</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/megapop/docs/Megapop_Manual.pdf"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Read the manual!</a>
-	<a class="game-button" href="{{ site.cdn_url }}/games/megapop.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download</a>
+	<a class="game-button" href="#megapop" data-ost="megapop"><span class="game-button-icon" aria-hidden="true">&#9835;</span>Listen to the soundtrack</a>
+	<a class="game-button" href="{{ site.cdn_url }}/games/megapop_soundtrack.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download the soundtrack</a>
 	<a class="game-button" href="https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/megapop">Discuss this game</a>
 </div>
 
