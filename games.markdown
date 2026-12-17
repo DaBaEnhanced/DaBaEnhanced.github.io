@@ -534,21 +534,35 @@ It runs in the browser on WebGPU, or WebGL2 where WebGPU isn't available: Chrome
 
 <article class="game-card" markdown="1">
 ### The Mysterious Island: Castaways
-<img src="{{ site.cdn_url }}/games/mysteriousisland/the_mysterious_island_castaways.jpg" alt="Megapop title" style="object-position: center;" />
+<img src="{{ site.cdn_url }}/games/mysteriousisland/the_mysterious_island_castaways.jpg" alt="The Mysterious Island: Castaways title" style="object-position: center;" />
 
-My second, original, fully released project!.
+**Update 1.2 is out (December 2026)!** Sandbox mode, seven languages and Windows and Linux versions.
+
+My second, original, fully released project!
 1865\. Five Union prisoners escape by balloon and are flung onto an uncharted island in the South Pacific, with nothing but the clothes on their backs. Lead Cyrus Smith’s castaways from bare survival to a Victorian colony with forges, farms, a telegraph and a home carved into Granite House. Uncover the island’s secrets before the volcano tears it apart. Then build a ship and sail south through five more islands, from fever jungles to the Antarctic ice, against pirates, mutineers and the sea itself.
 A hand-crafted colony saga after Jules Verne. Free to explore, hard to survive, impossible to forget.
 
 <div style="text-align: center; margin-top: 20px;">
-  <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/7cl0i2zevSk?si=6HHUJnkdHE1xz1EO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/-2d9WTJ1rvs" title="The Mysterious Island: Castaways 1.2 trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-Here is the full version.
+<details markdown="1">
+<summary><strong>What's new in 1.2</strong></summary>
+
+- **Sandbox mode:** any island, no story, no goals, no ending. Pick a generated island (size, climate, shape and seed: peak, twin peaks, crescent bay, fjords, caldera, broken coast) or one of the story's six, then choose the crew, the stores, the research you start with and how often raiders come. Random events, permadeath and a Creative mode where buildings go up at once and cost nothing.
+- **Free Play:** win a Voyage island and choose *Stay and build* to keep growing the colony with no raiders and no deadline.
+- **Seven languages:** English, Italian, German, French, Spanish, Portuguese and Chinese.
+- **Windows and Linux versions** on itch.io, with save files and full screen.
+- **A main theme:** an orchestral overture on the title screen.
+- **The manual** is updated, with a new chapter on the sandbox.
+
+</details>
+
+Free in your browser, or as a Windows and Linux download on itch.io.
 
 <div class="game-actions">
-	<a class="game-button itch-button" href="https://waldtier.itch.io/mysterious-island-castaways" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play on itch.io</a>
-	<a class="game-button" href="{{ site.cdn_url }}/games/mysteriousisland/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play the latest release candidate!</a>
+	<a class="game-button itch-button" href="https://waldtier.itch.io/mysterious-island-castaways" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play or download on itch.io</a>
+	<a class="game-button" href="{{ site.cdn_url }}/games/mysteriousisland/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play in browser</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/mysteriousisland/docs/TheMysteriousIsland_Manual.pdf"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Read the manual!</a>
 	<a class="game-button" href="https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/the-mysterious-island-castaways">Discuss this game</a>
 </div>
