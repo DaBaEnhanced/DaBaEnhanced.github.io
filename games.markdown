@@ -490,17 +490,36 @@ The demo (the first three sectors) is free in your browser on itch.io: Chrome or
 
 <article class="game-card" markdown="1">
 ### MegaPop
-<img src="{{ site.cdn_url }}/images/megapop.jpg" alt="Megapop title" style="object-position: center;" />
+<img src="{{ site.cdn_url }}/images/megapop_v110.jpg" alt="PROJECT MEGAPOP version 1.1 banner" style="object-position: center;" />
 
-My first, original, fully released project!.
+**Version 1.1 "Across the Sea" is out (December 2026)!** The biggest update since release: your people learn to sail to new shores, the world comes in nine shapes and two new sizes, and up to eight gods can now argue over it.
+
+My first, original, fully released project!
 **PROJECT MEGAPOP** is a retro-inspired god game where you guide a semi-autonomous civilization from primitive settlements to a dangerous technological future. Shape the land, influence your people, uncover local resources, push research forward, build industry, wage wars, and unleash divine powers as the world evolves around you. Every mountain moved, city founded, resource discovered, and war fought can change the course of history. And by the time your followers reach the nuclear age, they may have become powerful enough to survive without you... or destroy everything you helped them build.
 Think Populus meets Mega-lo-Mania!
 
 <div style="text-align: center; margin-top: 20px;">
-  <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/_21-Gv8oUUs?si=J-7osjqc_UMXRCJF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/7yZ3sMjUqQc" title="PROJECT MEGAPOP 1.1 trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-It runs in the browser on WebGPU: Chrome or Edge on a desktop recommended. The Windows and Linux downloads on itch.io add multiplayer for up to four gods, save files and fullscreen. Playable in English, Italian, German, French, Spanish, Portuguese and Chinese.
+<details markdown="1">
+<summary><strong>What's new in 1.1</strong></summary>
+
+- **Colonies across the sea:** towns with a harbour send settlers by ship, and crowded islands spill over to the next coast.
+- **Nine kinds of world:** Continent, Archipelago, Two Continents, Great River, Inland Sea, Highlands, Lakeland, Frozen North and Ring of Fire, with a map preview on the new-game screen.
+- **Volcanoes** on archipelagos, erupting on their own on the Ring of Fire.
+- **Huge and Insane worlds** (256 and 512 cells across) and one more zoom-out level.
+- **Up to seven rival gods**, four of them new: Fennimore the Overgrown, Aunt Cinder, Wobble of the Tides and Rosamund the Easily Flattered.
+- **Starting era and pace:** begin in the Medieval, Industrial or Atomic era, at Normal, Long or Marathon pace.
+- **The sea as a weapon:** lower the land under a town and it drowns.
+- **War at sea**, capitals that matter, pursuit of retreating armies, a new side mission (The Scattered Isles), campaign medals and a proper end screen with graphs and the story of your world.
+- **Multiplayer** (Windows and Linux): teams against the AI gods, the new map types, Huge worlds and up to eight gods in all.
+- **Better looking:** meandering rivers, town walls, ships, herds and birds, twice the animation frames for every effect, repainted eruptions, meteors and storms.
+- **Runs in more browsers:** without WebGPU the game now falls back to WebGL2 and looks the same. Saves are compressed, path finding is much faster on big worlds, and a long list of bugs is fixed.
+
+</details>
+
+It runs in the browser on WebGPU, or WebGL2 where WebGPU isn't available: Chrome or Edge on a desktop recommended. The Windows and Linux downloads on itch.io add multiplayer for up to four gods, save files and fullscreen. The manual is updated for 1.1. Playable in English, Italian, German, French, Spanish, Portuguese and Chinese.
 <div class="game-actions">
 	<a class="game-button itch-button" href="https://waldtier.itch.io/megapop" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play or download on itch.io</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/megapop/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play in browser</a>
@@ -531,7 +550,6 @@ Here is the full version.
 	<a class="game-button itch-button" href="https://waldtier.itch.io/mysterious-island-castaways" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play on itch.io</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/mysteriousisland/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play the latest release candidate!</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/mysteriousisland/docs/TheMysteriousIsland_Manual.pdf"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Read the manual!</a>
-	<a class="game-button" href="{{ site.cdn_url }}/games/mysteriousisland.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download</a>
 	<a class="game-button" href="https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/the-mysterious-island-castaways">Discuss this game</a>
 </div>
 
@@ -557,7 +575,6 @@ It runs in the browser on WebGPU: Chrome or Edge on a desktop with a reasonably 
 	<a class="game-button itch-button" href="https://waldtier.itch.io/living-worlds" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play on itch.io</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/livingworlds/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play in browser</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/livingworlds/docs/LivingWorlds_Manual.pdf"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Read the manual!</a>
-	<a class="game-button" href="{{ site.cdn_url }}/games/livingworlds.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download</a>
 	<a class="game-button" href="https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/living-worlds">Discuss this game</a>
 </div>
 
@@ -584,7 +601,6 @@ It runs in the browser on WebGPU (with a WebGL 2 fallback): Chrome or Edge on a 
 
 <div class="game-actions">
 	<a class="game-button" href="{{ site.cdn_url }}/games/thewronglaws/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play in browser</a>
-	<a class="game-button" href="{{ site.cdn_url }}/games/thewronglaws.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download</a>
 	<a class="game-button" href="https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/the-wrong-laws">Discuss this game</a>
 </div>
 
@@ -622,7 +638,6 @@ It runs in the browser on WebGPU (with a WebGL 2 fallback): Chrome or Edge recom
 <div class="game-actions">
 	<a class="game-button itch-button" href="https://waldtier.itch.io/vertebra" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play on itch.io</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/vertebra/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play in browser</a>
-	<a class="game-button" href="{{ site.cdn_url }}/games/vertebra.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/vertebra/docs/Vertebra_Manual.pdf"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Read the manual!</a>
 	<a class="game-button" href="#vertebra" data-ost="vertebra"><span class="game-button-icon" aria-hidden="true">&#9835;</span>Listen to the soundtrack</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/vertebra_soundtrack.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download the soundtrack</a>
@@ -661,7 +676,6 @@ It runs in the browser on WebGPU (with a WebGL 2 fallback): Chrome or Edge recom
 <div class="game-actions">
 	<a class="game-button itch-button" href="https://waldtier.itch.io/afterglow" target="_blank" rel="noopener"><span class="game-button-icon" aria-hidden="true">&#9733;</span>Play on itch.io</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/afterglow/index.html"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Play in browser</a>
-	<a class="game-button" href="{{ site.cdn_url }}/games/afterglow.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/afterglow/docs/AFTERGLOW_Manual.pdf"><span class="game-button-icon" aria-hidden="true">&#9654;</span>Read the manual!</a>
 	<a class="game-button" href="#afterglow" data-ost="afterglow"><span class="game-button-icon" aria-hidden="true">&#9835;</span>Listen to the soundtrack</a>
 	<a class="game-button" href="{{ site.cdn_url }}/games/afterglow_soundtrack.zip"><span class="game-button-icon" aria-hidden="true">&#8681;</span>Download the soundtrack</a>

@@ -1,0 +1,30 @@
+---
+layout: post
+title: "PROJECT MEGAPOP 1.1 \"Across the Sea\" released!"
+date: 2026-12-17 22:00:00 +0100
+excerpt: PROJECT MEGAPOP 1.1 - colonies across the sea, nine kinds of world and up to eight gods
+thumbnail: /images/megapop_v110.jpg
+slug: project-megapop-1-1-across-the-sea
+description: "PROJECT MEGAPOP 1.1 \"Across the Sea\": overseas colonies, nine kinds of world, volcanoes, Huge and Insane maps and up to eight gods. Free in your browser."
+image: https://assets.waldtier.com/images/megapop_v110.jpg
+---
+{% assign mp_video = "7yZ3sMjUqQc" %}
+
+**PROJECT MEGAPOP 1.1 "Across the Sea"** is out! The biggest update since release: your people learn to sail to new shores, the world comes in nine shapes and two new sizes, and up to eight gods can now argue over it.
+
+What's new:
+- colonies across the sea: towns with a harbour send their settlers by ship;
+- nine kinds of world, from Two Continents and Great River to Frozen North and the volcanic Ring of Fire;
+- Huge and Insane worlds, up to seven rival gods (four of them new) and one more zoom-out level;
+- pick your starting era (Medieval, Industrial or Atomic) and the pace of the ages;
+- drown towns by lowering the land, war at sea, capitals that matter, a new side mission and campaign medals;
+- multiplayer teams against the AI gods in the Windows and Linux versions;
+- prettier rivers, towns, ships and effects, a WebGL2 fallback for browsers without WebGPU, and a long list of fixes.
+
+<div style="text-align: center; margin-top: 20px;">
+  <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/{{ mp_video }}" title="PROJECT MEGAPOP 1.1 trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+Play it in the browser or get the Windows and Linux versions on [itch.io](https://waldtier.itch.io/megapop). The full changelog is in the [Games section](/games#megapop), and the [manual](https://assets.waldtier.com/games/megapop/docs/Megapop_Manual.pdf) is updated for 1.1.
+
+Raise land. Raise followers. Raise hell.
