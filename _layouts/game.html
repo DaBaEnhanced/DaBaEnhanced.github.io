@@ -1,0 +1,24 @@
+---
+layout: page
+---
+{% assign anchor = page.permalink | remove: '/' %}
+<div class="game-page" style="--game-accent: {{ page.accent }}">
+  <div class="game-lead">
+    <img class="game-cover" style="aspect-ratio: {{ page.ratio }}" src="{{ page.image }}" alt="{{ page.title | escape }} title artwork" fetchpriority="high">
+    <div>
+      <p class="game-genre">{{ page.genre }}</p>
+      <p class="game-hook">{{ page.description }}</p>
+      {% include game-actions.html game=page %}
+    </div>
+  </div>
+  <div class="game-story">
+    <div class="game-copy">
+      <h2>{% if page.section == 'port' %}About the port{% else %}About the game{% endif %}</h2>
+      {{ content }}
+      {% if page.section == 'port' %}{% include game-notice.html %}{% endif %}
+    </div>
+    {% include game-media.html game=page %}
+  </div>
+  <a class="game-back" href="{{ '/games/' | relative_url }}#{{ anchor }}">← Back to Games</a>
+</div>
+{% if page.ost %}{% include soundtrackPlayer.html %}{% endif %}

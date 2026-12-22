@@ -1,0 +1,35 @@
+{% assign item = include.game %}
+<div class="game-media">
+  {% if item.video %}
+    {% assign still = item.poster | default: item.shots[2] %}
+    {% if still %}
+      {% assign poster = site.cdn_url | append: still %}
+    {% else %}
+      {% assign poster = 'https://i.ytimg.com/vi/' | append: item.video | append: '/hqdefault.jpg' %}
+    {% endif %}
+    {% capture preview %}<!doctype html>
+      <html lang="en"><head><meta charset="utf-8"><style>
+        body { margin: 0; background: #100e11; }
+        a { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(#0909111f, #09091155), url('{{ poster }}') center / cover, url('{{ item.image }}') center / cover; }
+        a:focus-visible { outline: 3px solid white; outline-offset: -4px; }
+        a::before { content: ''; width: 68px; height: 48px; border-radius: 13px; background: #b53126; box-shadow: 0 3px 20px #0008; }
+        a:hover::before { background: #df4337; }
+        a::after { content: ''; position: absolute; border: 10px solid transparent; border-left: 17px solid white; transform: translateX(24%); }
+      </style></head>
+      <body><a href="https://www.youtube.com/embed/{{ item.video }}?autoplay=1" aria-label="Play trailer"></a></body></html>
+    {% endcapture %}
+    <div class="game-film">
+      <iframe loading="lazy" src="https://www.youtube.com/embed/{{ item.video }}" srcdoc="{{ preview | strip_newlines | escape }}" title="{{ item.title | escape }} trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <a href="https://youtu.be/{{ item.video }}" target="_blank" rel="noopener">Watch trailer on YouTube ↗</a>
+    </div>
+  {% endif %}
+  {% if item.shots %}
+    <div class="game-gallery{% if include.card %} game-slideshow{% endif %}" aria-label="{{ item.title | escape }} screenshots">
+      {% for path in item.shots %}
+        {% capture caption %}{{ item.title }} screenshot {{ forloop.index }}{% endcapture %}
+        {% if item.captions %}{% assign caption = item.captions[forloop.index0] %}{% endif %}
+        <a href="{{ site.cdn_url }}{{ path }}" target="_blank" rel="noopener"><img src="{{ site.cdn_url }}{{ path }}" alt="{{ caption | escape }}" loading="lazy"></a>
+      {% endfor %}
+    </div>
+  {% endif %}
+</div>

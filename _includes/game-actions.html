@@ -1,0 +1,26 @@
+{% assign item = include.game %}
+<div class="game-actions">
+  {% if item.play %}
+    <a class="game-button play-button" href="{{ site.cdn_url }}{{ item.play }}"><span aria-hidden="true">▶</span>{{ item.play_label | default: 'Play in browser' }}</a>
+  {% endif %}
+  {% if item.itch %}
+    <a class="game-button itch-button" href="{{ item.itch }}" target="_blank" rel="noopener">{{ item.itch_label | default: 'Play on itch.io' }} <span aria-hidden="true">↗</span></a>
+  {% endif %}
+  {% if item.local_manual %}
+    <a class="game-button" href="{{ item.local_manual | relative_url }}" download>Download manual (PDF)</a>
+  {% elsif item.manual %}
+    <a class="game-button" href="{{ site.cdn_url }}{{ item.manual }}">Read manual (PDF)</a>
+  {% endif %}
+  {% if item.ost %}
+    <button class="game-button" type="button" {% unless include.card %}id="soundtrack"{% endunless %} data-ost="{{ item.ost }}" aria-haspopup="dialog"><span aria-hidden="true">♫</span>Listen to soundtrack</button>
+  {% endif %}
+  {% if item.album %}
+    <a class="game-button" href="{{ site.cdn_url }}{{ item.album }}">Download soundtrack</a>
+  {% endif %}
+  {% if item.postmortem %}
+    <a class="game-button" href="{{ item.postmortem | relative_url }}">Read the post-mortem</a>
+  {% endif %}
+  {% if item.discussion %}
+    <a class="game-button" href="{{ item.discussion }}">Discuss this game</a>
+  {% endif %}
+</div>

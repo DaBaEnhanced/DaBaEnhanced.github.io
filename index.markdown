@@ -108,7 +108,7 @@ image: https://assets.waldtier.com/images/new_banner.jpg
     <h3 class="vault-card-title">Books</h3>
     <p class="vault-card-desc">Full-length novels, mostly hard sci-fi. Start with the Consent Engines saga.</p>
   </a>
-    <a class="vault-card" style="--accent: #e5484d;" href="/games">
+    <a class="vault-card" style="--accent: #e5484d;" href="/games/">
     <span class="vault-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.5 8h9a4.5 4.5 0 0 1 4.3 5.8l-1 3.2a2.2 2.2 0 0 1-4.1.2l-.7-1.5H8.9l-.7 1.5a2.2 2.2 0 0 1-4.1-.2l-1-3.2A4.5 4.5 0 0 1 7.5 8z"/><path d="M7 12v4M5 14h4M16 13h.01M18.5 15.5h.01"/></svg></span>
     <h3 class="vault-card-title">Games</h3>
     <p class="vault-card-desc">Original indie games like Megapop, Vertebra and AFTERGLOW, plus Amiga classics rebuilt from source. All free in your browser.</p>

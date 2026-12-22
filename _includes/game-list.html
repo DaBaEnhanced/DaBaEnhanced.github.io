@@ -1,0 +1,30 @@
+{% assign titles = site.pages | where: 'layout', 'game' | where: 'section', include.section | sort: 'order' %}
+<div class="game-list">
+{% for game in titles %}
+  {% assign anchor = game.permalink | remove: '/' %}
+  <article class="game-card" id="{{ anchor }}" style="--game-accent: {{ game.accent }}" aria-labelledby="{{ anchor }}-title">
+    <div class="game-lead">
+      <a href="{{ game.url | relative_url }}" class="game-art" aria-label="Visit {{ game.title | escape }}" tabindex="-1">
+        <img class="game-cover" src="{{ game.image }}" style="aspect-ratio: {{ game.ratio }}" alt="" loading="lazy">
+      </a>
+      <div>
+        <p class="game-genre">{{ game.genre }}</p>
+        <h3 id="{{ anchor }}-title"><a href="{{ game.url | relative_url }}">{{ game.title }}</a></h3>
+        <p class="game-hook">{{ game.description }}</p>
+        <div class="game-shortcuts">
+          <a class="game-button" href="{{ game.url | relative_url }}">Game page <span aria-hidden="true">→</span></a>
+          <a class="game-quick-play" href="{% if game.play %}{{ site.cdn_url }}{{ game.play }}{% else %}{{ game.itch }}{% endif %}">{% if game.play %}{{ game.play_label | default: 'Play in browser' }}{% else %}Play on itch.io{% endif %}</a>
+          <button type="button" class="game-toggle" aria-controls="{{ anchor }}-details" aria-expanded="true" hidden>Quick view</button>
+        </div>
+      </div>
+    </div>
+    <div class="game-card-body" id="{{ anchor }}-details">
+      {% include game-actions.html game=game card=true %}
+      <div class="game-story">
+        <div class="game-copy">{{ game.content | markdownify }}</div>
+        {% include game-media.html game=game card=true %}
+      </div>
+    </div>
+  </article>
+{% endfor %}
+</div>
