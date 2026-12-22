@@ -76,6 +76,23 @@
 	.ost-modal[data-theme="vertebra"] .ost-list .n { color: #ff8a3a; }
 	.ost-modal[data-theme="vertebra"] .ost-list .t { color: #f2e6cc; }
 	.ost-pill[data-theme="vertebra"] { background: #1a0f10; color: #f2e6cc; border-color: #c7361c; box-shadow: 0 0 18px rgba(199, 54, 28, 0.4); }
+	.ost-modal[data-theme="dominion"] { background: rgba(15, 8, 4, .86); }
+	.ost-modal[data-theme="dominion"] .ost-box {
+		background: radial-gradient(ellipse at 20% 0, #442719, #20150f 50%, #100c0b);
+		border-color: #b57d44; color: #fff1d2; box-shadow: 0 16px 70px #080501;
+	}
+	.ost-modal[data-theme="dominion"] .ost-side { border-color: #805538; }
+	.ost-modal[data-theme="dominion"] .ost-head h3 { font-family: Cinzel, Georgia, serif; color: #ffe2ab; }
+	.ost-modal[data-theme="dominion"] :is(.ost-now span, .ost-head p, .ost-vol, .ost-list .t small) { color: #d3b496; }
+	.ost-modal[data-theme="dominion"] :is(.ost-seek, .ost-list .n, .ost-list .d) { color: #f7bd78; }
+	.ost-modal[data-theme="dominion"] :is(.ost-ctl button, .ost-x), .ost-pill[data-theme="dominion"] {
+		background: #3b2117; color: #ffebc1; border-color: #b57d44; box-shadow: 0 4px 14px #120803;
+	}
+	.ost-modal[data-theme="dominion"] :is(.ost-ctl button:hover, .ost-ctl .ost-play, .ost-x:hover) { background: #954720; }
+	.ost-modal[data-theme="dominion"] input[type=range] { accent-color: #f7bd78; }
+	.ost-modal[data-theme="dominion"] .ost-list .t { color: #fff1d2; }
+	.ost-modal[data-theme="dominion"] .ost-list li:hover { background: #f6bd7615; }
+	.ost-modal[data-theme="dominion"] .ost-list li.cur { background: #ca63263d; }
 	.ost-modal[data-theme="thelosts"] { background: rgba(6, 2, 2, 0.84); }
 	.ost-modal[data-theme="thelosts"] .ost-box { background: radial-gradient(ellipse at 30% 0%, #2b0d0d 0%, #140808 55%, #0a0505 100%); color: #e8dcc4;
 		border: 1px solid #b0342a; border-radius: 6px; box-shadow: 0 0 0 1px #000, 0 0 44px rgba(176, 52, 42, 0.38); }
@@ -233,6 +250,60 @@ window.OST = Object.assign(window.OST || {}, {
 			["Live Fire", "Layer 7 contract · CEREBRA job · 152 BPM", "31-live-fire.mp3", 300],
 			["Backdoor", "Layer 7 contract · Pike's hack · 148 BPM", "32-backdoor.mp3", 257],
 			["The Way Out", "Layer 7 contract · Signal · 150 BPM", "33-the-way-out.mp3", 232]
+		]
+	},
+	dominion: {
+		title: "Dominion of the Exalted · Original Soundtrack",
+		sub: "45 tracks · 1 h 26 min · Kethra, Vael and the trailers",
+		base: "{{ site.cdn_url }}/games/dominion/soundtrack/",
+		cover: "cover.jpg",
+		artist: "Dominion of the Exalted",
+		tracks: [
+			["Dominion of the Exalted (Main Title)", "Main title", "01-dominion-of-the-exalted-main-title.mp3", 120],
+			["The Landing Plain", "Kethra", "02-the-landing-plain.mp3", 120],
+			["The Colony at Work", "Kethra", "03-the-colony-at-work.mp3", 120],
+			["Foundation", "Kethra", "04-foundation.mp3", 120],
+			["The Thaw", "The seasons", "05-the-thaw.mp3", 120],
+			["The Spore Season", "The seasons", "06-the-spore-season.mp3", 120],
+			["The Burn", "The seasons", "07-the-burn.mp3", 120],
+			["The Long Dark", "The seasons", "08-the-long-dark.mp3", 120],
+			["The Court", "The Dominion", "09-the-court.mp3", 120],
+			["The Throneworld", "The Dominion", "10-the-throneworld.mp3", 120],
+			["Dominion", "The Dominion", "11-dominion.mp3", 120],
+			["The Father of Spears", "The five gods", "12-the-father-of-spears.mp3", 120],
+			["The Mother of Wombs", "The five gods", "13-the-mother-of-wombs.mp3", 120],
+			["The Sower", "The five gods", "14-the-sower.mp3", 120],
+			["The Forge-Maker", "The five gods", "15-the-forge-maker.mp3", 120],
+			["The Silent One", "The five gods", "16-the-silent-one.mp3", 120],
+			["The Low Temple", "Temples and festivals", "17-the-low-temple.mp3", 120],
+			["The High Days", "Temples and festivals", "18-the-high-days.mp3", 120],
+			["Procession", "Temples and festivals", "19-procession.mp3", 120],
+			["Fear", "Unrest and war", "20-fear.mp3", 120],
+			["Frenzy", "Unrest and war", "21-frenzy.mp3", 120],
+			["Raid", "Unrest and war", "22-raid.mp3", 120],
+			["Expedition", "Unrest and war", "23-expedition.mp3", 120],
+			["Reckoning", "The Reckoning", "24-reckoning.mp3", 120],
+			["The Eternal Dominion", "Kethra endings", "25-the-eternal-dominion.mp3", 100],
+			["The Rising", "Kethra endings", "26-the-rising.mp3", 100],
+			["The Truth", "Kethra endings", "27-the-truth.mp3", 100],
+			["The Last Seeding", "Kethra endings", "28-the-last-seeding.mp3", 100],
+			["The Second Charge", "Between worlds", "29-the-second-charge.mp3", 120],
+			["Vael", "Vael", "30-vael.mp3", 120],
+			["Under the Canopy", "Vael", "31-under-the-canopy.mp3", 120],
+			["The Rains", "Vael seasons", "32-the-rains.mp3", 120],
+			["The Bloom", "Vael seasons", "33-the-bloom.mp3", 120],
+			["The Hunting Nights", "Vael seasons", "34-the-hunting-nights.mp3", 120],
+			["Dread", "Under the canopy", "35-dread.mp3", 120],
+			["The First Charge", "Under the canopy", "36-the-first-charge.mp3", 120],
+			["The Heart of Vael", "Under the canopy", "37-the-heart-of-vael.mp3", 120],
+			["Into the Green", "Under the canopy", "38-into-the-green.mp3", 120],
+			["Jungle Battle", "Under the canopy", "39-jungle-battle.mp3", 120],
+			["Held", "Vael endings", "40-held.mp3", 100],
+			["Swallowed", "Vael endings", "41-swallowed.mp3", 100],
+			["The Graft", "Vael endings", "42-the-graft.mp3", 100],
+			["Trailer I: The Heartbeat", "Trailer music", "43-trailer-i-the-heartbeat.mp3", 100],
+			["Trailer II: The Three Parts", "Trailer music", "44-trailer-ii-the-three-parts.mp3", 100],
+			["Trailer III: The Long Build", "Trailer music", "45-trailer-iii-the-long-build.mp3", 92]
 		]
 	},
 	thelosts: {

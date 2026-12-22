@@ -1,0 +1,28 @@
+---
+layout: page
+title: Dominion of the Exalted
+description: Rule a colony on Kethra, play the Act I demo on itch.io, watch the trailer, listen to the soundtrack or download the player's manual.
+permalink: /dominion-of-the-exalted/
+image: https://assets.waldtier.com/images/dominion.jpg
+---
+<style>
+  .dx-intro { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(20px, 3vw, 40px); align-items: center; }
+  .dx-intro img, .dx-gallery img, .dx-trailer { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; border-radius: 6px; }
+  .dx-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .dx-actions .itch-button { grid-column: 1 / -1; }
+  .dx-actions .game-button { justify-content: center; text-align: center; }
+  @media (max-width: 460px) { .dx-actions { grid-template-columns: 1fr; } }
+  .dx-actions .game-button { display: inline-flex; gap: 8px; align-items: center; padding: 10px 14px; border: 1px solid #875e3b; border-radius: 6px; background: #291d16; color: #ffe2ab; font-weight: 600; }
+  .dx-actions .itch-button { background: #b33c35; border-color: #fa7269; color: white; }
+  .dx-actions .game-button:hover, .dx-actions .game-button:focus-visible { background: #88431f; color: white; }
+  .dx-caption { color: #d3b496; margin: 20px 0; }
+  .dx-media { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; margin: 28px 0; }
+  .dx-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .dx-gallery a:hover, .dx-gallery a:focus-visible { outline: 2px solid #f7bd78; outline-offset: 2px; }
+  .dx-media h2 { font-size: 1.35rem; }
+  .dx-media p { margin: 12px 0; }
+  @media (max-width: 899px) { .dx-intro, .dx-media { grid-template-columns: 1fr; } }
+</style>
+{% include dominion.html %}
+<p><a href="{{ '/games' | relative_url }}#dominion-of-the-exalted">← Back to Games</a></p>
+{% include soundtrackPlayer.html %}

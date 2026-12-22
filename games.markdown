@@ -2,7 +2,7 @@
 layout: page
 title: "Games"
 permalink: /games
-description: "Free browser games: original indie titles like Project Megapop, Vertebra, AFTERGLOW and DEEPLINK, plus Amiga classics like Saint Dragon and Alien Breed 3D."
+description: "Play the Dominion of the Exalted demo, explore original games like Project Megapop and DEEPLINK, and revisit Amiga classics."
 image: https://assets.waldtier.com/images/new_banner.jpg
 redirect_from: /Games.html
 ---
@@ -415,7 +415,17 @@ Here are the games I've been developing lately (well, mostly vibecoding), starti
 
 ## Original games
 
-MegaPop allows you to guide a semi-autonomous civilization to a dangerous technological future. But what about shaping a planet and making it habitable? That's [**Living Worlds**](#living-worlds)! And if you would rather bend the physics than the planet, try [**The Wrong Laws**](#the-wrong-laws). Or just grow a dragon's spine out of an empire's war machines and burn it all down in [**Vertebra**](#vertebra). And if you would rather race a stolen prototype through 1999 as imagined in 1986, with a girl living in the dashboard, that's [**AFTERGLOW**](#afterglow). And if you would rather lead four sleepers through a dying generation ship, one action point at a time, try [**Ark 02: The Losts**](#ark-02-the-losts). And if you would rather dive into 1996 cyberspace at 150 BPM and flip between two worlds on the beat, that's my newest game, [**DEEPLINK**](#deeplink)!
+MegaPop allows you to guide a semi-autonomous civilization to a dangerous technological future. But what about shaping a planet and making it habitable? That's [**Living Worlds**](#living-worlds)! And if you would rather bend the physics than the planet, try [**The Wrong Laws**](#the-wrong-laws). Or just grow a dragon's spine out of an empire's war machines and burn it all down in [**Vertebra**](#vertebra). And if you would rather race a stolen prototype through 1999 as imagined in 1986, with a girl living in the dashboard, that's [**AFTERGLOW**](#afterglow). And if you would rather lead four sleepers through a dying generation ship, one action point at a time, try [**Ark 02: The Losts**](#ark-02-the-losts). And if you would rather dive into 1996 cyberspace at 150 BPM and flip between two worlds on the beat, try [**DEEPLINK**](#deeplink)!
+
+My latest game is [**Dominion of the Exalted**](#dominion-of-the-exalted). How long can you rule a planet when your subjects are learning to live without you?
+
+<article class="game-card" markdown="1">
+### Dominion of the Exalted
+<img src="{{ site.cdn_url }}/images/dominion.jpg" alt="The Ark lands on Kethra under the title Dominion of the Exalted" width="1280" height="720" style="width: 100%; height: auto;" />
+
+{% include dominion.html card=true %}
+
+</article>
 
 <article class="game-card" markdown="1">
 ### DEEPLINK
