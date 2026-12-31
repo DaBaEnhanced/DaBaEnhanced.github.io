@@ -10,7 +10,7 @@ description: "Explore the Amiga squad RPG in your browser, try the level editor 
 image: "https://assets.waldtier.com/images/hg_banner.jpg"
 ratio: "1916 / 821"
 play: "/HG/index.html"
-postmortem: "/_games/HG_POSTMORTEM.html"
+postmortem: "/postmortems/hired-guns/"
 discussion: "https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/hired-guns"
 shots:
   - /images/HG/1.jpg

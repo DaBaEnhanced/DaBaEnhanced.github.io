@@ -1,0 +1,41 @@
+{%- comment -%}Extra structured data for Google (jekyll-seo-tag already adds WebSite/WebPage/BlogPosting).{%- endcomment -%}
+{%- capture person -%}{"@type": "Person", "@id": "{{ site.url }}/#author", "name": "D. B. Waldtier", "url": "{{ site.url }}/about/", "sameAs": ["https://waldtier.itch.io", "https://ko-fi.com/dbwaldtier", "https://github.com/DaBaEnhanced", "https://www.youtube.com/{{ site.youtube_username }}"]}{%- endcapture -%}
+{%- if page.url == "/" or page.url == "/about/" %}
+<script type="application/ld+json">{"@context": "https://schema.org", {{ person | remove_first: '{' }}</script>
+{%- endif -%}
+{%- if page.layout == "game" %}
+{%- assign genre = page.genre | split: " · " | last -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": "{{ site.url }}{{ page.url }}",
+  "image": {{ page.image | jsonify }},
+  "genre": {{ genre | jsonify }},
+  "gamePlatform": "Web browser",
+  "applicationCategory": "Game",
+  "isAccessibleForFree": true{% if page.section != "port" %},
+  "author": {"@id": "{{ site.url }}/#author", "@type": "Person", "name": "D. B. Waldtier"},
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": {% if page.play %}"{{ site.cdn_url }}{{ page.play }}"{% else %}{{ page.itch | jsonify }}{% endif %}}{% endif %}
+}
+</script>
+{%- endif -%}
+{%- if page.url == "/books" or page.url == "/books.html" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BookSeries",
+  "name": "Consent Engines",
+  "author": {{ person }},
+  "url": "{{ site.url }}/books",
+  "hasPart": [
+    {"@type": "Book", "name": "Songs on Rocks", "position": 1, "author": {"@id": "{{ site.url }}/#author"}, "image": "{{ site.cdn_url }}/videos/ce1.jpg", "sameAs": "https://www.amazon.com/dp/B0HKS8BYMG", "bookFormat": ["https://schema.org/EBook", "https://schema.org/Paperback", "https://schema.org/Hardcover"]},
+    {"@type": "Book", "name": "Redshift Vows", "position": 2, "author": {"@id": "{{ site.url }}/#author"}, "image": "{{ site.cdn_url }}/videos/ce2.jpg", "sameAs": "https://www.amazon.com/dp/B0HKSSH321", "bookFormat": ["https://schema.org/EBook", "https://schema.org/Paperback", "https://schema.org/Hardcover"]},
+    {"@type": "Book", "name": "The Mosaic Drift", "position": 3, "author": {"@id": "{{ site.url }}/#author"}, "image": "{{ site.cdn_url }}/videos/ce3.jpg", "sameAs": "https://www.amazon.com/dp/B0HN97TTT3", "bookFormat": ["https://schema.org/EBook", "https://schema.org/Paperback", "https://schema.org/Hardcover"]},
+    {"@type": "Book", "name": "The Revocation War", "position": 4, "author": {"@id": "{{ site.url }}/#author"}, "image": "{{ site.cdn_url }}/videos/ce4.jpg", "sameAs": "https://www.amazon.com/dp/B0HN94NH3M", "bookFormat": ["https://schema.org/EBook", "https://schema.org/Paperback", "https://schema.org/Hardcover"]}
+  ]
+}
+</script>
+{%- endif -%}

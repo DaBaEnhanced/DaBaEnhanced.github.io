@@ -9,7 +9,7 @@ description: "Dominion of the Exalted is a dark sci-fi colony builder for Window
 image: https://assets.waldtier.com/images/dominion.jpg
 ---
 
-In [Ark 02](/games#ark-02-the-losts) I made you wake up on a dying spaceship. This time I've let you land.
+In [Ark 02](/ark-02-the-losts/) I made you wake up on a dying spaceship. This time I've let you land.
 
 Unfortunately, you can't breathe the air.
 

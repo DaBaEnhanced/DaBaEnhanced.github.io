@@ -1,7 +1,9 @@
 ---
 layout: page
 title: "Rebuilding Breathless, and reading the engine that made it"
-categories: jekyll update
+permalink: /postmortems/breathless/
+description: "How Breathless, Fields of Vision's 1996 Amiga FPS, was translated from its original 68020 source into a JavaScript browser port, and how its engine works."
+redirect_from: /_games/BREATHLESS_POSTMORTEM.html
 ---
 
 ## A technical postmortem of an Amiga-to-HTML/JavaScript/WebGPU port

@@ -1,7 +1,9 @@
 ---
 layout: page
 title: "Rebuilding Alien Breed 3D from the source that almost survived"
-categories: jekyll update
+permalink: /postmortems/alien-breed-3d/
+description: "How Alien Breed 3D, Team17's Amiga FPS, was rebuilt for the browser from source code that almost didn't survive: engine, rendering, data and the gaps."
+redirect_from: /_games/ALIENBREED3D_POSTMORTEM.html
 ---
 
 ## A technical postmortem of an Amiga-to-HTML/JavaScript port

@@ -1,7 +1,9 @@
 ---
 layout: page
 title: "Rebuilding Menace from a 1988 Amiga Disk"
-categories: jekyll update
+permalink: /postmortems/menace/
+description: "How DMA Design's 1988 Amiga shooter Menace was recovered from a floppy disk image and rebuilt for the browser without the original source code."
+redirect_from: /_games/MENACE_POSTMORTEM.html
 ---
 
 ## A technical postmortem of an Amiga-to-HTML/JavaScript port

@@ -10,7 +10,7 @@ description: "Take on all twenty levels of the 1996 shooter in the original 320 
 image: "https://assets.waldtier.com/breatheless/banner.jpg"
 ratio: "2172 / 724"
 play: "/breatheless/play.html"
-postmortem: "/_games/BREATHLESS_POSTMORTEM.html"
+postmortem: "/postmortems/breathless/"
 discussion: "https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/breathless"
 shots:
   - /breatheless/shot1.jpg

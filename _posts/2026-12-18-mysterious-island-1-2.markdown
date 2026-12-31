@@ -23,6 +23,6 @@ What's new:
   <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/{{ tmi_video }}" title="The Mysterious Island: Castaways 1.2 trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-Play it free in the browser from the [Games section](/games#the-mysterious-island-castaways), or get the Windows and Linux versions on [itch.io](https://waldtier.itch.io/mysterious-island-castaways). The [manual](https://assets.waldtier.com/games/mysteriousisland/docs/TheMysteriousIsland_Manual.pdf) has the full sandbox chapter.
+Play it free in the browser from the [game page](/the-mysterious-island-castaways/), or get the Windows and Linux versions on [itch.io](https://waldtier.itch.io/mysterious-island-castaways). The [manual](https://assets.waldtier.com/games/mysteriousisland/docs/TheMysteriousIsland_Manual.pdf) has the full sandbox chapter.
 
 Survive the island. Unravel its mystery. Sail south.

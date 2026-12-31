@@ -123,12 +123,12 @@ image: https://assets.waldtier.com/images/new_banner.jpg
     <h3 class="vault-card-title">Poetry</h3>
     <p class="vault-card-desc">Verses written long before the AI got involved.</p>
   </a>
-    <a class="vault-card" style="--accent: #3ecf8e;" href="/video">
+    <a class="vault-card" style="--accent: #3ecf8e;" href="/video.html">
     <span class="vault-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/><path d="M3 9h18"/></svg></span>
     <h3 class="vault-card-title">Videos</h3>
     <p class="vault-card-desc">Trippy AI-generated animations from the early diffusion-model days.</p>
   </a>
-  <a class="vault-card" style="--accent: #4c9eff;" href="/physics">
+  <a class="vault-card" style="--accent: #4c9eff;" href="/physics.html">
     <span class="vault-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.5"/><path d="M4.9 7.8c2.2-3.7 9.2-3.1 13.2.4s3.5 7.1 1.3 8.4-6.5-.4-10.5-3.9-6.2-7.6-4-8.9z"/><path d="M19.1 7.8c-2.2-3.7-9.2-3.1-13.2.4s-3.5 7.1-1.3 8.4 6.5-.4 10.5-3.9 6.2-7.6 4-8.9z"/></svg></span>
     <h3 class="vault-card-title">Physics</h3>
     <p class="vault-card-desc">A speculative theory of everything, built as the backbone for upcoming novels.</p>

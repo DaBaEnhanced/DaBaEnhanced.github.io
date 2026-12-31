@@ -10,7 +10,7 @@ description: "Blast through all six levels of DMA Design’s 1988 shooter. Find 
 image: "https://assets.waldtier.com/menace/menace.jpg"
 ratio: "2172 / 724"
 play: "/menace/play.html"
-postmortem: "/_games/MENACE_POSTMORTEM.html"
+postmortem: "/postmortems/menace/"
 discussion: "https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/menace"
 shots:
   - /menace/shot1.jpg

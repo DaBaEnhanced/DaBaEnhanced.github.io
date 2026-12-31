@@ -10,7 +10,7 @@ description: "Fly a mechanical dragon through one of my favourite Amiga shooters
 image: "https://assets.waldtier.com/images/sd_banner.jpg"
 ratio: "2170 / 725"
 play: "/saintdragon/engine/full.html"
-postmortem: "/_games/SD_POSTMORTEM.html"
+postmortem: "/postmortems/saint-dragon/"
 discussion: "https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/saint-dragon"
 shots:
   - /images/SD/13.jpg

@@ -5,7 +5,7 @@
   <article class="game-card" id="{{ anchor }}" style="--game-accent: {{ game.accent }}" aria-labelledby="{{ anchor }}-title">
     <div class="game-lead">
       <a href="{{ game.url | relative_url }}" class="game-art" aria-label="Visit {{ game.title | escape }}" tabindex="-1">
-        <img class="game-cover" src="{{ game.image }}" style="aspect-ratio: {{ game.ratio }}" alt="" loading="lazy">
+        <img class="game-cover" src="{{ game.image }}" style="aspect-ratio: {{ game.ratio }}" alt="{{ game.title | escape }} cover art" loading="lazy">
       </a>
       <div>
         <p class="game-genre">{{ game.genre }}</p>

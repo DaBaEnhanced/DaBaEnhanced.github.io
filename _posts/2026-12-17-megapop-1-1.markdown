@@ -25,6 +25,6 @@ What's new:
   <iframe width="100%" style="aspect-ratio: 16 / 9; height: auto;" src="https://www.youtube.com/embed/{{ mp_video }}" title="PROJECT MEGAPOP 1.1 trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-Play it in the browser or get the Windows and Linux versions on [itch.io](https://waldtier.itch.io/megapop). The full changelog is in the [Games section](/games#megapop), and the [manual](https://assets.waldtier.com/games/megapop/docs/Megapop_Manual.pdf) is updated for 1.1.
+Play it in the browser or get the Windows and Linux versions on [itch.io](https://waldtier.itch.io/megapop). The full changelog is in the [game page](/megapop/), and the [manual](https://assets.waldtier.com/games/megapop/docs/Megapop_Manual.pdf) is updated for 1.1.
 
 Raise land. Raise followers. Raise hell.

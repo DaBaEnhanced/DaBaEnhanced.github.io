@@ -10,7 +10,7 @@ description: "Fight through sixteen levels of Team17’s 1995 shooter. Switch be
 image: "https://assets.waldtier.com/games/ab3d/ab3d_banner.jpg"
 ratio: "1916 / 821"
 play: "/games/ab3d/play.html"
-postmortem: "/_games/ALIENBREED3D_POSTMORTEM.html"
+postmortem: "/postmortems/alien-breed-3d/"
 discussion: "https://github.com/DaBaEnhanced/DaBaEnhanced.github.io/discussions/categories/alien-breed-3d"
 shots:
   - /games/ab3d/shot1.jpg

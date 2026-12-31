@@ -1,7 +1,9 @@
 ---
 layout: page
 title: "Rebuilding Saint Dragon from a 1990 Amiga Disk"
-categories: jekyll update
+permalink: /postmortems/saint-dragon/
+description: "How Saint Dragon was recovered from a copy-protected 1990 Amiga disk image and an unlabelled 68000 binary, and rebuilt as a near pixel-perfect browser port."
+redirect_from: /_games/SD_POSTMORTEM.html
 ---
 
 

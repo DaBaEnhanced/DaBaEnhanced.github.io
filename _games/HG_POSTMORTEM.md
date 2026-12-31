@@ -1,7 +1,9 @@
 ---
 layout: page
 title: "Hired Guns Web Port — Post-Mortem"
-categories: jekyll update
+permalink: /postmortems/hired-guns/
+description: "How the Amiga CD32 Hired Guns was ported to HTML, JavaScript and WebGPU at its native resolution, four-player split screen included, using the original assembly as the spec."
+redirect_from: /_games/HG_POSTMORTEM.html
 ---
 
 ## Executive summary
